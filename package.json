@@ -1,0 +1,15 @@
+{
+  "name": "nexsys",
+  "version": "1.0.0",
+  "description": "NexSys: Next-Generation System Management",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm run build:backend && npm run build:frontend",
+    "test": "node --test tests/phase1_health_test.mjs tests/phase2_process_test.mjs tests/phase3_scheduling_test.mjs tests/phase4_sync_test.mjs tests/phase5_deadlock_test.mjs tests/phase6_memory_test.mjs tests/phase7_storage_test.mjs tests/phase8_telemetry_test.mjs tests/phase9_analytics_test.mjs tests/phase10_integration_test.mjs tests/phase11_security_qa_test.mjs tests/mlfq_synopsis_test.mjs"
+  }
+}

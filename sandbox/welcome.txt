@@ -1,0 +1,2 @@
+NexSys Sandboxed Workspace
+All file operations are strictly jailed inside sandbox/.
