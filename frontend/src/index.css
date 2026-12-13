@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='dark-cyan'] {
+  --nx-bg: #0b0f17;
+  --nx-sidebar: #0f1522;
+  --nx-surface: #131b2a;
+  --nx-border: #1e293b;
+  --nx-accent: #22d3ee;
+  --nx-text: #f8fafc;
+}
+
+[data-theme='high-contrast'] {
+  --nx-bg: #05070b;
+  --nx-sidebar: #0a0e17;
+  --nx-surface: #101624;
+  --nx-border: #475569;
+  --nx-accent: #38bdf8;
+  --nx-text: #ffffff;
+}
+
+[data-theme='emerald-terminal'] {
+  --nx-bg: #07110d;
+  --nx-sidebar: #0a1813;
+  --nx-surface: #0f211a;
+  --nx-border: #1e3a2f;
+  --nx-accent: #34d399;
+  --nx-text: #ecfdf5;
+}
+
+@layer base {
+  body {
+    background-color: var(--nx-bg);
+    color: var(--nx-text);
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+.nx-shell-bg {
+  background-color: var(--nx-bg);
+  color: var(--nx-text);
+}
+
+.nx-sidebar {
+  background-color: var(--nx-sidebar);
+  border-color: var(--nx-border);
+}
+
+.nx-header,
+.nx-surface {
+  background-color: var(--nx-surface);
+  border-color: var(--nx-border);
+}
+
+[data-theme='high-contrast'] .border-\[\#1E293B\] {
+  border-color: #475569 !important;
+}
+
+[data-theme='emerald-terminal'] .border-\[\#1E293B\] {
+  border-color: #1e3a2f !important;
+}
